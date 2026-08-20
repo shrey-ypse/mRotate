@@ -1,0 +1,52 @@
+{
+  "Finance & Fraud Detection": {
+    "rows": 2000,
+    "columns": 5,
+    "crosstabs_generated": 3,
+    "significant_associations": 1,
+    "group_comparisons_tested": 3,
+    "outliers_isolated": 3,
+    "stratified_reps_preserved": 12,
+    "evidence_package_bytes": 3693
+  },
+  "Retail & E-commerce": {
+    "rows": 1500,
+    "columns": 6,
+    "crosstabs_generated": 1,
+    "significant_associations": 1,
+    "group_comparisons_tested": 6,
+    "outliers_isolated": 8,
+    "stratified_reps_preserved": 22,
+    "evidence_package_bytes": 4440
+  },
+  "Healthcare & Clinical": {
+    "rows": 1200,
+    "columns": 6,
+    "crosstabs_generated": 1,
+    "significant_associations": 1,
+    "group_comparisons_tested": 6,
+    "outliers_isolated": 7,
+    "stratified_reps_preserved": 9,
+    "evidence_package_bytes": 3845
+  },
+  "HR Analytics & Attrition": {
+    "rows": 1470,
+    "columns": 6,
+    "crosstabs_generated": 3,
+    "significant_associations": 2,
+    "group_comparisons_tested": 6,
+    "outliers_isolated": 8,
+    "stratified_reps_preserved": 9,
+    "evidence_package_bytes": 3631
+  },
+  "Logistics & Supply Chain": {
+    "rows": 1800,
+    "columns": 6,
+    "crosstabs_generated": 1,
+    "significant_associations": 1,
+    "group_comparisons_tested": 6,
+    "outliers_isolated": 9,
+    "stratified_reps_preserved": 9,
+    "evidence_package_bytes": 3675
+  }
+}

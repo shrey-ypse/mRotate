@@ -1,0 +1,30 @@
+# Environment variables & secrets (CRITICAL)
+.env
+*.env
+openrouter.txt
+*.key
+*.pem
+
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Data & Output logs
+failure_log.json
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
